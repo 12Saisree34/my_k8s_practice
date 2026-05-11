@@ -5,7 +5,7 @@ metadata:
 spec:
   type: NodePort
   selector: 
-    name: redpod_app
+    app: redpod-app
   Ports: 
     - port: 80
-      nodeport: 32000
+      nodePort: 32000
