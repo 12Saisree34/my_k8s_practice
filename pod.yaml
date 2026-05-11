@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: resourcepod
+  label:
+    app: redpod_app
+spec:
+  containers:
+    - name: resource_container
+      image: nginx
+      ports:
+        - containerPort:80
+  resources:
+    requests:
+      memory: 64mi
+      cpu : 250m
+    limits:
+      memory: 128mi
+      cpu: 500m
